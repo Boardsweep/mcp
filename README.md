@@ -4,7 +4,7 @@
 
 </div>
 
-Add Boardsweep to **Claude**, **ChatGPT**, **Claude Code**, **Cursor** or **VS Code**, then ask in plain words: *"Find software internships in Seattle that list pay"* or *"Which quant firms have new grad roles open?"* Your assistant searches thousands of US tech internships and new grad roles read straight from company job boards, and every result links to the employer's own posting.
+Add Boardsweep to **Claude**, **ChatGPT**, **Claude Code**, **Cursor** or **VS Code**, then ask in plain words: *"Find software internships in Seattle that list pay"* or *"Which quant firms have new grad roles open?"* Your assistant searches thousands of US and Canadian tech internships and new grad roles read straight from company job boards, and every result links to the employer's own posting.
 
 It's a free, read-only [MCP](https://modelcontextprotocol.io) server. There's nothing to install and no account or key needed.
 
@@ -78,7 +78,7 @@ Any other client that supports remote MCP servers over streamable HTTP works the
 
 | Tool | What it does | Inputs |
 | --- | --- | --- |
-| `search_roles` | Open US tech internships and new grad roles, newest first, 25 a page. Each result links to the employer's own application page. | `level` (`internship` or `newgrad`), `track` (`software`, `aiml`, `quant`, `hardware`, `product`, `design`, `security`), `location` (a US metro or `remote`), `query` (words in the title or company), `company` (a slug from `find_company`), `page` |
+| `search_roles` | Open US and Canadian tech internships and new grad roles, newest first, 25 a page. Each result links to the employer's own application page. | `level` (`internship` or `newgrad`), `track` (`software`, `aiml`, `quant`, `hardware`, `product`, `design`, `security`), `location` (a US or Canadian metro, or `remote`), `query` (words in the title or company), `company` (a slug from `find_company`), `page` |
 | `find_company` | Companies with open roles that match a name, with their counts and their page on boardsweep.io | `name` |
 | `list_filters` | Every value `search_roles` accepts for `track` and `location` | none |
 
@@ -94,7 +94,7 @@ npx @modelcontextprotocol/inspector --cli https://boardsweep.io/mcp --transport 
 
 - **Read-only, no sign-in.** The server can only search. It never sees your email, resume or chats, and it can't apply to anything.
 - **About a day behind.** It returns the same roles as Boardsweep's free lists. Subscribers get them by email or push notification [the moment they're posted](https://boardsweep.io/?utm_source=github&utm_medium=readme&utm_campaign=mcp#pricing).
-- **US and remote roles,** in software, AI/ML, quant, hardware, product, design and security.
+- **US, Canadian and remote roles,** in software, AI, ML and data, quant, hardware, product, design and security.
 
 <br>
 
